@@ -1,2 +1,6 @@
 Good morning
+<<<<<<< HEAD
 Good night
+=======
+Good afternoon
+>>>>>>> 5a74964 (2nd commit)
